@@ -1,6 +1,11 @@
 <p align="center">
-  <img src="assets/header.svg" alt="PURPOSE.md: a poor man's feature map for coding agents" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img src="assets/header-light.svg" alt="PURPOSE.md" width="100%">
+  </picture>
 </p>
+
+<p align="center"><b>A minimal feature map for coding agents.</b></p>
 
 A short file in each module folder that tells a coding agent what the folder is
 for. Before the agent writes code, it reads the folder's `PURPOSE.md` and its

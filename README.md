@@ -18,7 +18,7 @@ up in the wrong module and spreads into a structure that was built well.
 `PURPOSE.md` keeps the seams between modules clean, and the agents write and
 update the files themselves.
 
-The background is in the blog post: `[LINK: blog post]`.
+The background is in the blog post: [PURPOSE.md: a minimal feature map for coding agents](https://dev.to/linards_liepenieks/purposemd-a-minimal-feature-map-for-coding-agents-5p1).
 
 ## The format
 
